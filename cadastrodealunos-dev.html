@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Alunos</title>
+  <link rel="stylesheet" href="cadastrodealunos-dev.css">
+</head>
+<body>
+
+  <!-- Área do formulário -->
+  <div class="form-container">
+    <h2>Novo Aluno</h2>
+    <input type="text" id="nome" placeholder="Nome do aluno">
+    <input type="number" id="idade" placeholder="Idade do aluno">
+    <button id="salvar">Salvar</button>
+
+    <div id="preview">
+      Preencha os campos para ver o preview...
+    </div>
+  </div>
+
+  <!-- Área da lista -->
+  <div class="list-container">
+    <h2>Lista de Alunos Cadastrados</h2>
+    <ul id="lista"></ul>
+    <button id="limpar">Limpar todos</button>
+  </div>
+
+  <script src="cadastrodealunos-dev.js"></script>
+</body>
+</html>
